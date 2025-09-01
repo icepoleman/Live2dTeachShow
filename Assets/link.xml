@@ -1,0 +1,7 @@
+<linker>
+  <!-- Prevent stripping of Cubism types used via reflection or generated bindings -->
+  <assembly fullname="Live2D.Cubism.Core" preserve="all" />
+  <assembly fullname="Live2D.Cubism.Framework" preserve="all" />
+  <assembly fullname="Live2D.Cubism.Framework.Json" preserve="all" />
+  <assembly fullname="Live2D.Cubism.Framework.Motion" preserve="all" />
+</linker>

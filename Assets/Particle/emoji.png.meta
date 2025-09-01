@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 543cbb9c280c97d4caba65cfb075ee0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1364985341484625608
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_0"
+  - first:
+      213: -5442940268861346029
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_1"
+  - first:
+      213: -8722682651614791242
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_2"
+  - first:
+      213: -8865916732873461076
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_3"
+  - first:
+      213: 6989641233904024681
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_4"
+  - first:
+      213: -48409789547404211
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_5"
+  - first:
+      213: -5334320439992383610
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_6"
+  - first:
+      213: -7374738324205435029
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_7"
+  - first:
+      213: 5633490049706109166
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_8"
+  - first:
+      213: 7529290596899064302
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_9"
+  - first:
+      213: -102168069887944814
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_10"
+  - first:
+      213: -844361260477489442
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_11"
+  - first:
+      213: 7219497946699882251
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_12"
+  - first:
+      213: 3527424841349117565
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_13"
+  - first:
+      213: 2149171926061870326
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_14"
+  - first:
+      213: -3113038810718640099
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_15"
+  - first:
+      213: -9126021469173149190
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_16"
+  - first:
+      213: -5155461044526907010
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_17"
+  - first:
+      213: 3178910282765803302
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_18"
+  - first:
+      213: 8844006221750466506
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_19"
+  - first:
+      213: 7308961489090625234
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_20"
+  - first:
+      213: 5398681459437657015
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_21"
+  - first:
+      213: 8207350460104908795
+    second: "\u2014Pngtree\u2014a set of different emojis_6953870_22"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_0"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1081
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce6ec2afe661f210800000000000000
+      internalID: 1364985341484625608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_1"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1081
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fa9d4d9aac674b0800000000000000
+      internalID: -5442940268861346029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_2"
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1078
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9b906d75ec2f680800000000000000
+      internalID: -8722682651614791242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_3"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1104
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2b2e084bfe5f480800000000000000
+      internalID: -8865916732873461076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_4"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1110
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cb5466ba1300160800000000000000
+      internalID: 6989641233904024681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_5"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1081
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44206a8d83045ff0800000000000000
+      internalID: -48409789547404211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_6"
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1054
+        width: 22
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687062082dfa8f5b0800000000000000
+      internalID: -5334320439992383610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_7"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 821
+        width: 191
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b678642319aa7a990800000000000000
+      internalID: -7374738324205435029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_8"
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 821
+        width: 191
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee82e6a4a5d2e2e40800000000000000
+      internalID: 5633490049706109166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_9"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 821
+        width: 153
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee98bdee7e96d7860800000000000000
+      internalID: 7529290596899064302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_10"
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 818
+        width: 191
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29711f68ea6059ef0800000000000000
+      internalID: -102168069887944814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_11"
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 607
+        width: 153
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede532f38e93844f0800000000000000
+      internalID: -844361260477489442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_12"
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 610
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f55b9c12fc03460800000000000000
+      internalID: 7219497946699882251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_13"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 610
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76b080443ee3f030800000000000000
+      internalID: 3527424841349117565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_14"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 610
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fce82eda7463dd10800000000000000
+      internalID: 2149171926061870326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_15"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 385
+        width: 191
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d186c1bf1b34cc4d0800000000000000
+      internalID: -3113038810718640099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_16"
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 385
+        width: 191
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1985553dbd95180800000000000000
+      internalID: -9126021469173149190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_17"
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 385
+        width: 191
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e710c9bae7f1478b0800000000000000
+      internalID: -5155461044526907010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_18"
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 387
+        width: 189
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f97114f02cd1c20800000000000000
+      internalID: 3178910282765803302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_19"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 153
+        width: 189
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7f7c61dc83cba70800000000000000
+      internalID: 8844006221750466506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_20"
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 150
+        width: 153
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2deb142ffb5ae6560800000000000000
+      internalID: 7308961489090625234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_21"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 153
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbd4451f28fbea40800000000000000
+      internalID: 5398681459437657015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014a set of different emojis_6953870_22"
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 151
+        width: 207
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff11b152cd56e170800000000000000
+      internalID: 8207350460104908795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u2014Pngtree\u2014a set of different emojis_6953870_0": 1364985341484625608
+      "\u2014Pngtree\u2014a set of different emojis_6953870_1": -5442940268861346029
+      "\u2014Pngtree\u2014a set of different emojis_6953870_10": -102168069887944814
+      "\u2014Pngtree\u2014a set of different emojis_6953870_11": -844361260477489442
+      "\u2014Pngtree\u2014a set of different emojis_6953870_12": 7219497946699882251
+      "\u2014Pngtree\u2014a set of different emojis_6953870_13": 3527424841349117565
+      "\u2014Pngtree\u2014a set of different emojis_6953870_14": 2149171926061870326
+      "\u2014Pngtree\u2014a set of different emojis_6953870_15": -3113038810718640099
+      "\u2014Pngtree\u2014a set of different emojis_6953870_16": -9126021469173149190
+      "\u2014Pngtree\u2014a set of different emojis_6953870_17": -5155461044526907010
+      "\u2014Pngtree\u2014a set of different emojis_6953870_18": 3178910282765803302
+      "\u2014Pngtree\u2014a set of different emojis_6953870_19": 8844006221750466506
+      "\u2014Pngtree\u2014a set of different emojis_6953870_2": -8722682651614791242
+      "\u2014Pngtree\u2014a set of different emojis_6953870_20": 7308961489090625234
+      "\u2014Pngtree\u2014a set of different emojis_6953870_21": 5398681459437657015
+      "\u2014Pngtree\u2014a set of different emojis_6953870_22": 8207350460104908795
+      "\u2014Pngtree\u2014a set of different emojis_6953870_3": -8865916732873461076
+      "\u2014Pngtree\u2014a set of different emojis_6953870_4": 6989641233904024681
+      "\u2014Pngtree\u2014a set of different emojis_6953870_5": -48409789547404211
+      "\u2014Pngtree\u2014a set of different emojis_6953870_6": -5334320439992383610
+      "\u2014Pngtree\u2014a set of different emojis_6953870_7": -7374738324205435029
+      "\u2014Pngtree\u2014a set of different emojis_6953870_8": 5633490049706109166
+      "\u2014Pngtree\u2014a set of different emojis_6953870_9": 7529290596899064302
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
